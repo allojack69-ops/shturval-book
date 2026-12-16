@@ -35,6 +35,74 @@
 }
 @media(max-width:390px){.navlinks{gap:9px;font-size:8px}.navlinks .buy{padding:8px}.hero h1{font-size:34vw}.hero-foot{font-size:7px}.chapter-name{font-size:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Signature identity: THE THRESHOLD — one paper, one ink, one gate mark */
+:root{--blue:#2344d6;--blue2:#1836b8;--ink:#172018;--paper:#f0ede4;--white:#fff;--line:#c9c6ba;--muted:#65685f;--lime:#d8f36a}
+html,body{background:var(--paper)!important;color:var(--ink)!important}
+.header{background:var(--paper)!important;color:var(--ink)!important;border-bottom:1px solid var(--line)!important}
+.brand{color:var(--ink)!important;display:flex;align-items:center}
+.brand:before,.side-label:before,.hero-kicker:before,.num:before,.hero-foot span:first-child:before,.quote cite:before{
+ content:"";display:inline-block;width:12px;height:15px;flex:0 0 12px;
+ border:1.5px solid var(--blue);border-bottom:0;border-radius:8px 8px 0 0;
+ background:radial-gradient(circle at 50% 86%,var(--blue) 0 2px,transparent 2.5px);
+ margin-right:9px;vertical-align:-2px
+}
+.navlinks{color:var(--ink)!important}
+.navlinks a{opacity:1!important}
+.navlinks a:hover{color:var(--blue)!important}
+.navlinks .buy{background:var(--blue)!important;color:white!important}
+.hero{background:var(--paper)!important;color:var(--ink)!important;min-height:0!important;padding:clamp(54px,8vw,100px) 0 28px!important;border-bottom:1px solid var(--line)}
+.hero-grid{min-height:0!important;align-items:center!important}
+.hero-kicker,.hero-sub{color:var(--muted)!important}
+.hero h1{color:var(--ink)!important;font-size:clamp(130px,23vw,300px)!important}
+.hero h1 span{color:var(--blue)!important}
+.hero-copy{margin-top:0!important}
+.hero-copy h2{color:var(--ink)!important}
+.hero-copy p{color:#555b52!important}
+.map-art{filter:none!important;max-width:560px!important}
+.hero-foot{border-color:var(--line)!important;color:var(--muted)!important}
+.button{border-color:var(--blue)!important;color:var(--blue)!important;transition:background .2s,color .2s,transform .2s}
+.button.primary{background:var(--blue)!important;color:white!important;border-color:var(--blue)!important}
+.button:hover{background:var(--ink)!important;color:white!important}
+.manifesto,.section,.quote,.contents,.about,.final{background:var(--paper)!important;color:var(--ink)!important}
+.manifesto,.section,.quote,.contents,.about,.final{border-bottom:1px solid var(--line)!important}
+.manifesto h2,.section-head h2,.principle h3,.quote blockquote,.contents h2,.group-name,.chapter-name,.about h2,.final h2{color:var(--ink)!important}
+.manifesto h2 span,.contents h2 span{color:var(--blue)!important}
+.side-label,.eyebrow,.principle .num,.chapter-number,.count,.plus{color:var(--blue)!important}
+.side-label{display:flex;align-items:flex-start;gap:0}
+.section-head .deck,.contents-intro{color:#555b52!important}
+.principle{border-color:var(--line)!important}
+.principle article,.principle article+article{border-color:var(--line)!important}
+.principle p,.manifesto-bottom p,.about-copy p{color:#555b52!important}
+.quote{padding-top:clamp(66px,9vw,110px)!important;padding-bottom:clamp(66px,9vw,110px)!important}
+.quote blockquote{border-left:2px solid var(--blue);padding-left:clamp(20px,4vw,48px)}
+.quote cite{color:var(--muted)!important}
+.contents{background:var(--paper)!important}
+.chapter-item{border-color:var(--line)!important}
+.group-meta{color:var(--muted)!important}
+.search{color:var(--ink)!important}
+.search::placeholder{color:#77796f!important}
+.empty{color:var(--muted)!important}
+.facts,.fact{border-color:var(--line)!important}
+.fact span:first-child{color:var(--muted)!important}
+.fact span:last-child{color:var(--ink)!important}
+.about .button{border-color:var(--blue)!important;color:var(--blue)!important}
+.final{padding:clamp(70px,9vw,120px) 0!important}
+.final p{color:#555b52!important}
+.footer{background:var(--paper)!important;color:var(--muted)!important;border-top:1px solid var(--line)!important}
+.footer-links a:hover{color:var(--blue)!important}
+@media(max-width:800px){
+ .hero{padding:48px 0 22px!important}
+ .hero-grid{gap:26px!important}
+ .hero h1{font-size:clamp(128px,31vw,210px)!important}
+ .map-art{width:min(78%,340px)!important;grid-row:2!important;justify-self:center!important}
+ .hero-copy{margin-top:4px!important}
+ .hero-copy h2{font-size:clamp(34px,8.5vw,49px)!important}
+ .hero-foot{margin-top:25px!important}
+ .brand:before,.side-label:before,.hero-kicker:before,.num:before,.hero-foot span:first-child:before,.quote cite:before{width:10px;height:13px;flex-basis:10px;margin-right:7px}
+ .final{padding:70px 0!important}
+}
+
 </style>
 </head>
 <body>
@@ -42,22 +110,16 @@
 <header class="header"><nav class="nav wrap" aria-label="Головна навігація"><a class="brand" href="author.html">VITALII MIHOVICH</a><div class="navlinks"><a href="#idea">Ідея</a><a href="#contents">Розділи</a><a href="#author">Автор</a><a class="buy" href="#read">Книга ↗</a></div></nav></header>
 <main id="main">
 <section class="hero"><div class="wrap"><div class="hero-grid"><div><div class="hero-kicker">Філософська притча · Віталій Мігович · 35 розділів</div><h1>САД<span style="color:var(--lime)">.</span></h1><div class="hero-sub">Атлас людського світу / Видання 01</div></div>
-<svg class="map-art" viewBox="0 0 680 650" role="img" aria-label="Графічна карта Саду з межами, стежками та центральним деревом">
-<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1"/></pattern></defs>
-<rect x="22" y="22" width="636" height="606" fill="url(#grid)" stroke="#fff" stroke-opacity=".65"/>
-<path d="M72 92H590V554H72Z" fill="none" stroke="#d8f36a" stroke-width="2"/>
-<path d="M72 323H590M331 92V554" stroke="#fff" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="6 7"/>
-<path d="M72 323C150 323 170 170 331 170S510 323 590 323" fill="none" stroke="#d8f36a" stroke-width="3"/>
-<path d="M331 554C331 480 210 430 210 323S270 220 331 170" fill="none" stroke="#d8f36a" stroke-width="3"/>
-<circle cx="331" cy="323" r="95" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/>
-<circle cx="331" cy="323" r="68" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>
-<circle cx="331" cy="323" r="40" fill="#d8f36a"/>
-<path d="M331 283V363M291 323H371" stroke="#2446e8" stroke-width="2"/>
-<path d="M72 306V340M590 306V340" stroke="#fff" stroke-width="5"/>
-<path d="M72 323H30M590 323H650" stroke="#d8f36a" stroke-width="2"/>
-<g fill="#fff" font-family="DM Mono,monospace" font-size="11" letter-spacing="2"><text x="72" y="68">ПЕРША МЕЖА</text><text x="420" y="115">ПІЗНАННЯ</text><text x="90" y="590">КООРДИНАТА 01 / САД</text><text x="480" y="590">НЕМАЄ МАПИ</text></g>
-<g fill="#d8f36a"><circle cx="210" cy="323" r="5"/><circle cx="452" cy="323" r="5"/><circle cx="331" cy="170" r="5"/><circle cx="331" cy="476" r="5"/></g>
-<g stroke="#fff" stroke-width="1" opacity=".8"><path d="M620 50V90M600 70H640"/><path d="M48 540V580M28 560H68"/></g>
+<svg class="map-art" viewBox="0 0 620 620" role="img" aria-label="Відкрита брама Саду та зерно за порогом">
+<path d="M92 548V286C92 145 190 58 310 58S528 145 528 286V548" fill="none" stroke="#2446e8" stroke-width="2"/>
+<path d="M144 548V294C144 182 211 112 310 112S476 182 476 294V548" fill="none" stroke="#2446e8" stroke-width="1" opacity=".48"/>
+<path d="M92 548H252M368 548H528" stroke="#2446e8" stroke-width="2"/>
+<path d="M252 548L310 500L368 548" fill="none" stroke="#2446e8" stroke-width="1.5"/>
+<circle cx="310" cy="382" r="13" fill="#2446e8"/>
+<circle cx="310" cy="382" r="38" fill="none" stroke="#2446e8" stroke-width="1" opacity=".45"/>
+<circle cx="310" cy="382" r="66" fill="none" stroke="#2446e8" stroke-width="1" opacity=".2"/>
+<path d="M310 58V22M310 582V548M74 382H92M528 382H546" stroke="#2446e8" stroke-width="1"/>
+<g fill="#2446e8" font-family="DM Mono,monospace" font-size="10" letter-spacing="2"><text x="92" y="590">ПОРОГ</text><text x="430" y="590">ЗЕРНО</text><text x="310" y="28" text-anchor="middle">САД / 01</text></g>
 </svg>
 <div class="hero-copy"><h2>Перший Сад був даний. Другий треба було створити.</h2><p>Людина виходить за межі готового світу, намагається зрозуміти його закони — і зрештою мусить відповісти за світ, який залишить після себе.</p><div class="hero-actions"><a class="button primary" href="#read">Знайти книгу <span>↗</span></a><a class="button" href="#idea">Дослідити ідею <span>↓</span></a></div></div></div>
 <div class="hero-foot"><span>Карта № 01 · Початок</span><span>Від даного — до створеного</span><span>Українською</span></div></div></section>
