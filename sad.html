@@ -10,7 +10,7 @@
 <meta property="og:type" content="book">
 <meta property="og:title" content="САД. Між поясненням і сумнівом">
 <meta property="og:description" content="Філософська притча Віталія Міговича.">
-<meta property="og:image" content="https://shturval-book.pages.dev/file_000000004e8081f48751edcbe049607b.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,12 +27,67 @@
 @keyframes breath{0%,100%{opacity:.3}50%{opacity:.85}}
 @media(max-width:760px){.header{height:66px}.brand{font-size:16px}.links{gap:14px;font-size:8px}.links a:nth-child(2),.links a:nth-child(3){display:none}.hero{min-height:850px;min-height:100svh;background-position:60% center}.hero:before{background:linear-gradient(90deg,#100b0bf2,#100b0bc9 55%,#100b0b60),linear-gradient(0deg,#100d0d 0%,transparent 55%,#100d0d55)}.hero-inner{padding:125px 0 42px}.hero-kicker{font-size:8px}.hero-desc{font-size:12px;max-width:340px}.hero-index{bottom:42px}.section{padding:82px 0}.section-head,.passage-inner{grid-template-columns:1fr;gap:23px}.section h2{font-size:clamp(48px,12vw,76px)}.intro{font-size:20px;margin-top:20px}.origin-copy{margin:36px 0 0;grid-template-columns:1fr;gap:17px}.origin-copy p{font-size:11px}.passage blockquote{font-size:clamp(37px,9vw,54px)}.contents-top{display:block}.contents-top p{margin-top:18px}.search{margin-top:40px}.chapter-list{grid-template-columns:1fr}.chapter:nth-child(odd),.chapter:nth-child(even){margin:0}.chapter{padding:15px 0}.chapter-name{font-size:21px}.note-grid{grid-template-columns:1fr;gap:28px;margin-top:38px}.note p{font-size:16px}.author-inner{display:block}.author a{display:inline-block;margin-top:20px}.footer-inner{display:block}.footer-links{margin-top:15px;gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Cover-led art direction: dark wall, illuminated threshold, distant tree and crescent */
+.hero{min-height:100svh;align-items:center;background:#100d0d;isolation:isolate}
+.hero:before{background:radial-gradient(ellipse at 74% 52%,#b77a3424 0%,transparent 34%),linear-gradient(90deg,#100d0d 0%,#100d0df2 34%,#100d0d88 61%,#100d0d22 100%)}
+.hero:after{background:radial-gradient(ellipse at 75% 53%,#e8ad5528,transparent 33%);mix-blend-mode:screen;animation:breath 8s ease-in-out infinite}
+.hero-inner{width:min(var(--max),calc(100% - var(--g)*2));margin:0 auto;padding:170px 0 90px;max-width:var(--max)}
+.hero-inner>*{max-width:58%}
+.hero-scene{position:absolute;z-index:1;right:clamp(12px,5vw,76px);top:50%;transform:translateY(-49%);width:min(43vw,610px);height:min(78svh,790px);opacity:.96;filter:drop-shadow(0 22px 45px #000b)}
+.hero-scene svg{width:100%;height:100%;display:block}
+.hero-index{z-index:3}
+@media(max-width:760px){
+ .hero{min-height:100svh;align-items:flex-end}
+ .hero:before{background:linear-gradient(0deg,#100d0d 0%,#100d0de8 36%,#100d0d50 74%,#100d0d24 100%)}
+ .hero-scene{width:min(78vw,390px);height:52svh;right:50%;top:7%;transform:translateX(50%);opacity:.82}
+ .hero-inner{padding:55svh 0 62px}
+ .hero-inner>*{max-width:100%}
+ h1{font-size:clamp(88px,24vw,142px)}
+ .subtitle{font-size:clamp(32px,9vw,48px);margin:22px 0 16px}
+ .hero-desc{font-size:12px;max-width:390px}
+ .hero-index{bottom:22px;right:0;font-size:8px}
+}
 </style>
 </head>
 <body id="top">
 <header class="header"><nav class="nav wrap" aria-label="Головна навігація"><a class="brand" href="#top">САД</a><div class="links"><a href="#about">Про книгу</a><a href="#contents">Зміст</a><a href="#author">Автор</a><a class="buy" href="#read">Знайти книгу ↗</a></div></nav></header>
 <main>
-<section class="hero" aria-label="САД. Між поясненням і сумнівом"><div class="wrap hero-inner"><div class="hero-kicker eyebrow">Філософська притча <span>·</span> Віталій Мігович</div><h1>САД<span>.</span></h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="hero-desc">Книга про пізнання, межі, свободу та відповідальність за власні пояснення світу.</p><div class="hero-actions"><a class="btn primary" href="#contents">Переглянути зміст <span>↓</span></a><a class="btn" href="#about">Увійти в розмову <span>↘</span></a></div></div><div class="hero-index">35 РОЗДІЛІВ · ФІЛОСОФСЬКА ПРИТЧА</div></section>
+<section class="hero" aria-label="САД. Між поясненням і сумнівом"><div class="wrap hero-inner"><div class="hero-kicker eyebrow">Філософська притча <span>·</span> Віталій Мігович</div><h1>САД<span>.</span></h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="hero-desc">Книга про пізнання, межі, свободу та відповідальність за власні пояснення світу.</p><div class="hero-actions"><a class="btn primary" href="#contents">Переглянути зміст <span>↓</span></a><a class="btn" href="#about">Увійти в розмову <span>↘</span></a></div></div><div class="hero-scene" aria-hidden="true"><svg viewBox="0 0 620 880" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#29201b"/><stop offset=".48" stop-color="#100d0d"/><stop offset="1" stop-color="#211711"/></linearGradient>
+ <linearGradient id="stone" x2="1"><stop stop-color="#3b291a"/><stop offset=".45" stop-color="#a56d32"/><stop offset=".72" stop-color="#4a2d18"/><stop offset="1" stop-color="#211711"/></linearGradient>
+ <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#fff0bd"/><stop offset=".42" stop-color="#e6a84d"/><stop offset="1" stop-color="#8e4e20"/></linearGradient>
+ <radialGradient id="sky"><stop stop-color="#f8e4b7"/><stop offset=".6" stop-color="#c99455"/><stop offset="1" stop-color="#5a3926"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+ <pattern id="grain" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M2 7l7-2m10 15l8-3M5 32l11-2m14-20l5 2" stroke="#d7b78b" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect x="10" y="8" width="600" height="864" rx="3" fill="url(#wall)"/>
+<rect x="10" y="8" width="600" height="864" fill="url(#grain)" opacity=".8"/>
+<ellipse cx="330" cy="500" rx="210" ry="320" fill="#d58c3c" opacity=".22" filter="url(#blur)"/>
+<!-- threshold and illuminated opening -->
+<path d="M170 230H450V800H170Z" fill="#070605"/>
+<path d="M194 252H426V790H194Z" fill="url(#sky)"/>
+<path d="M194 252H426V790H194Z" fill="url(#glow)" opacity=".26"/>
+<circle cx="345" cy="386" r="44" fill="#f3e5c4" opacity=".92"/>
+<circle cx="365" cy="374" r="43" fill="#c99455"/>
+<path d="M194 652Q250 602 300 635T426 625V790H194Z" fill="#695038"/>
+<path d="M194 688Q260 650 316 676T426 661V790H194Z" fill="#3c3a22"/>
+<path d="M194 728Q265 696 330 720T426 704V790H194Z" fill="#242b1c"/>
+<!-- distant tree -->
+<path d="M312 714Q316 672 306 644M311 680l-31-28m32 18l29-31m-30 6l-7-39" stroke="#28251a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g fill="#343a25"><ellipse cx="285" cy="635" rx="36" ry="22"/><ellipse cx="320" cy="620" rx="42" ry="26"/><ellipse cx="347" cy="642" rx="34" ry="21"/><ellipse cx="310" cy="650" rx="48" ry="24"/></g>
+<path d="M194 790H426" stroke="#f4c477" stroke-width="8" opacity=".8" filter="url(#blur)"/>
+<!-- heavy stone reveal -->
+<path d="M146 210H474V835H425V258H195V835H146Z" fill="url(#stone)"/>
+<path d="M146 210H474V238H146Z" fill="#6a4628"/>
+<path d="M146 210H195V835H146Z" fill="#302218"/>
+<path d="M425 238H474V835H425Z" fill="#2b1d14"/>
+<path d="M195 258H425" stroke="#e9b46b" stroke-opacity=".55" stroke-width="3"/>
+<path d="M146 835H474" stroke="#dba354" stroke-opacity=".7" stroke-width="3"/>
+<path d="M10 820Q170 780 300 825T610 812V872H10Z" fill="#17150f"/>
+<g stroke="#c89a55" stroke-opacity=".7" stroke-width="2" fill="none"><path d="M36 855q12-25 17-2m0 2q-3-18 9-27m-9 27q15-15 20-8M550 853q8-28 15-6m0 6q0-18 12-22"/></g>
+</svg></div><div class="hero-index">35 РОЗДІЛІВ · ФІЛОСОФСЬКА ПРИТЧА</div></section>
 <section class="section" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">01 / Про книгу</div><div><h2>Сад — це не відповідь.<br><em>Це початок питання.</em></h2><p class="intro">Спочатку людина опиняється всередині світу, меж якого не обирала. Потім починає помічати самі межі — і питати, хто їх провів, що вони захищають і чи можна їх переступити.</p></div></div><div class="origin-copy"><p>«САД» — <strong>філософська притча</strong>, а не історична хроніка чи підручник. Її персонажі й сцени узагальнені та вигадані.</p><p>Історичні, наукові й технологічні явища стають опорами для роздуму. Факти слід відрізняти від авторських висновків: саме висновки, а не остаточні відповіді, є предметом цієї книги.</p></div></div></section>
 <section class="passage"><div class="wrap passage-inner"><div class="eyebrow">02 / Початок</div><div><blockquote>«Свободу людина починає відчувати лише тоді, коли перед нею з’являється те, чого робити не можна».</blockquote><cite>Із першого розділу «САД»</cite></div></div></section>
 <section class="section contents" id="contents"><div class="wrap"><div class="contents-top"><div><div class="eyebrow">03 / Зміст книги</div><h2 style="margin-top:20px">Тридцять п’ять<br><em>кроків назовні.</em></h2></div><p>Від першої межі — до повернення. Знайди розділ за назвою або переглянь послідовність книги.</p></div><label class="search"><span>⌕</span><input id="chapterSearch" type="search" placeholder="Знайти розділ за назвою…" autocomplete="off" aria-label="Пошук розділу"></label><div class="chapter-list" id="chapterList">
