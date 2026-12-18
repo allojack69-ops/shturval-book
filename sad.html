@@ -70,6 +70,58 @@
  .hero-inner{padding:48svh 0 58px!important}
  .hero-inner>*{max-width:100%}
 }
+
+/* Art-directed landing page: crop the actual project artwork, not the mockup typography. */
+body{background:#100908;color:#eee3d2;font-family:'Manrope',sans-serif}
+.header{position:absolute;height:86px}
+.nav{border-bottom:1px solid rgba(220,177,106,.28)}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;letter-spacing:.24em;color:#e8c17d}
+.links{font-size:10px;letter-spacing:.16em}
+.links .buy{background:rgba(18,10,7,.28);border-color:#c89a55;color:#f1ce91}
+.hero{
+ min-height:100svh;align-items:center;isolation:isolate;
+ background:#160b08 url('/file_000000004e8081f48751edcbe049607b.png') right center/auto 142% no-repeat!important;
+}
+.hero:before{
+ background:linear-gradient(90deg,rgba(13,8,7,.98) 0%,rgba(13,8,7,.93) 25%,rgba(13,8,7,.63) 43%,rgba(13,8,7,.08) 72%,rgba(13,8,7,.08) 100%),linear-gradient(0deg,rgba(13,8,7,.72),transparent 30%)!important;
+}
+.hero:after{background:radial-gradient(ellipse at 76% 57%,rgba(231,164,76,.18),transparent 34%);mix-blend-mode:screen}
+.hero-inner{padding:170px 0 110px;max-width:var(--max)}
+.hero-inner>*{max-width:49%}
+.hero-kicker{font:10px var(--mono);letter-spacing:.22em;color:#d9ad6c;margin-bottom:38px}
+h1{font:500 clamp(112px,17vw,236px)/.72 'Cormorant Garamond',Georgia,serif;letter-spacing:-.065em;color:#f2e6d4}
+h1 span{color:#d5a35d}
+.subtitle{font:500 clamp(36px,5vw,68px)/.98 'Cormorant Garamond',Georgia,serif;letter-spacing:.01em;color:#e9d8bd;margin:38px 0 24px}
+.hero-desc{font-size:13px;line-height:2;color:#d5c6b3;max-width:410px}
+.btn{font:10px var(--mono);letter-spacing:.15em;padding:16px 21px}
+.btn.primary{background:linear-gradient(135deg,#e7bd77,#b77b35);border-color:#d6a45e;color:#21140b}
+.section{background:#100d0c}
+.section h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.035em}
+.section h2 em{color:#d7ad70}
+.intro{font-family:'Cormorant Garamond',Georgia,serif;color:#d7c8b5}
+.origin-copy p,.note p,.closing-copy p{font-family:'Manrope',sans-serif;line-height:2}
+.passage{background:linear-gradient(110deg,#21140f,#110d0b 70%);border-color:#c89a5533}
+.passage blockquote{font-family:'Cormorant Garamond',Georgia,serif}
+.contents{background:#17110e}
+.chapter{border-color:rgba(201,157,94,.22)}
+.chapter-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(21px,2.4vw,29px)}
+.chapter:hover{color:#efc989}
+.search{border-color:#b9874c}
+.search input{font-family:'Manrope',sans-serif}
+.closing{background:radial-gradient(ellipse at 80% 55%,rgba(171,105,42,.16),transparent 38%),#120d0b}
+.author,.footer{background:#0d0a09}
+@media(max-width:760px){
+ .header{height:66px}
+ .hero{min-height:100svh;align-items:flex-end;background-size:auto 105%!important;background-position:72% center!important}
+ .hero:before{background:linear-gradient(0deg,rgba(13,8,7,.98) 0%,rgba(13,8,7,.88) 38%,rgba(13,8,7,.32) 75%,rgba(13,8,7,.16) 100%)!important}
+ .hero-inner{padding:0 0 70px}
+ .hero-inner>*{max-width:100%}
+ .hero-kicker{margin-bottom:24px}
+ h1{font-size:clamp(92px,24vw,140px)}
+ .subtitle{font-size:clamp(35px,10vw,50px);margin:26px 0 16px}
+ .hero-desc{max-width:340px}
+}
+
 </style>
 </head>
 <body id="top">
