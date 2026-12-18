@@ -1,178 +1,19 @@
 <!doctype html>
 <html lang="uk">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#100d0d">
-<title>САД. Між поясненням і сумнівом — Віталій Мігович</title>
-<meta name="description" content="САД — філософська притча Віталія Міговича. Тридцять п’ять розділів про пізнання, межі, віру, мову, людину та свободу.">
-<link rel="canonical" href="https://shturval-book.pages.dev/sad">
-<meta property="og:type" content="book">
-<meta property="og:title" content="САД. Між поясненням і сумнівом">
-<meta property="og:description" content="Філософська притча Віталія Міговича.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#100d0d;--bg2:#171110;--paper:#e9dfd0;--muted:#a99b8c;--gold:#c89a55;--gold2:#e5bd7c;--line:#b58a5538;--serif:'Cormorant Garamond',Georgia,serif;--sans:Manrope,Arial,sans-serif;--mono:'DM Mono',monospace;--g:clamp(22px,6.2vw,104px);--max:1440px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(var(--max),calc(100% - var(--g)*2));margin:auto}.mono,.eyebrow{font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase}.eyebrow{color:var(--gold2)}
-.header{position:absolute;z-index:20;inset:0 0 auto;height:82px}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8d7b52b}.brand{font:600 19px var(--serif);letter-spacing:.2em}.links{display:flex;align-items:center;gap:clamp(16px,3vw,42px);font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}.links a{color:#e8dfd2c9;transition:color .25s}.links a:hover{color:var(--gold2)}.links .buy{border:1px solid #c89a5590;padding:12px 16px;color:var(--gold2)}
-.hero{min-height:880px;min-height:100svh;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:#100b0b}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#100b0bf2 0%,#100b0bbf 36%,#100b0b30 72%,#100b0b55 100%),linear-gradient(0deg,#100d0d 0%,#100d0d05 43%,#100d0d58 100%)}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 70% 48%,#e0a34b22,transparent 34%);mix-blend-mode:screen;animation:breath 8s ease-in-out infinite}.hero-inner{position:relative;z-index:2;padding:180px 0 64px}.hero-kicker{display:flex;align-items:center;gap:15px;margin-bottom:32px}.hero-kicker:before{content:"";width:38px;height:1px;background:var(--gold)}h1{font:500 clamp(108px,19vw,270px)/.72 var(--serif);letter-spacing:-.055em;margin:0;color:#f1e4cf;text-shadow:0 8px 55px #0008}h1 span{color:var(--gold)}.subtitle{font:500 clamp(32px,5vw,68px)/.93 var(--serif);letter-spacing:.005em;margin:34px 0 24px;max-width:680px}.hero-desc{max-width:460px;color:#d0c3b4;font-size:13px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:35px}.btn{display:inline-flex;align-items:center;gap:28px;padding:15px 19px;border:1px solid #c89a5580;color:var(--gold2);font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase;transition:.25s}.btn:hover{background:#c89a55;color:#170f0b}.btn.primary{background:var(--gold);color:#1b120c;border-color:var(--gold)}.btn.primary:hover{background:var(--gold2)}.hero-index{position:absolute;right:0;bottom:67px;color:#d9c6a37a;font:9px var(--mono);letter-spacing:.2em;writing-mode:vertical-rl}
-.section{position:relative;padding:clamp(76px,10vw,148px) 0;border-top:1px solid var(--line);overflow:hidden}.section:before{content:"";position:absolute;left:var(--g);top:0;width:1px;height:42px;background:linear-gradient(var(--gold),transparent);opacity:.55}.section-head{display:grid;grid-template-columns:.36fr 1fr;gap:clamp(30px,7vw,110px)}.section h2{font:500 clamp(48px,7.2vw,100px)/.92 var(--serif);letter-spacing:-.025em;margin:0;max-width:1000px}.section h2 em{font-weight:400;color:var(--gold2)}.intro{max-width:680px;font:400 clamp(18px,2.1vw,25px)/1.55 var(--serif);color:#d0c3b4;margin:30px 0 0}.origin-copy{display:grid;grid-template-columns:1fr 1fr;gap:clamp(25px,7vw,100px);margin:65px 0 0 36%;padding-top:27px;border-top:1px solid var(--line)}.origin-copy p{font-size:12px;line-height:2;color:var(--muted);max-width:420px;margin:0}.origin-copy strong{color:var(--paper);font-weight:500}
-.passage{padding:clamp(80px,11vw,160px) 0;background:linear-gradient(110deg,#1b1411,#120e0d 60%,#1a120f);border-block:1px solid var(--line);position:relative;overflow:hidden}.passage:after{content:"“";position:absolute;right:8%;top:-.28em;color:#d5a35b0d;font:500 35vw/.8 var(--serif)}.passage-inner{position:relative;z-index:1;display:grid;grid-template-columns:.36fr 1fr;gap:clamp(30px,7vw,110px)}.passage blockquote{margin:0;max-width:920px;font:500 clamp(34px,6vw,78px)/1.05 var(--serif);color:#eadbc5}.passage cite{display:block;margin-top:32px;color:var(--gold2);font:9px var(--mono);font-style:normal;letter-spacing:.16em;text-transform:uppercase}
-.contents{background:var(--bg2)}.contents-top{display:flex;align-items:flex-end;justify-content:space-between;gap:30px}.contents-top p{max-width:340px;color:var(--muted);font-size:11px;line-height:1.8}.search{margin:55px 0 26px;display:flex;align-items:center;gap:14px;border-bottom:1px solid #c89a5570;padding:0 0 14px;max-width:600px}.search span{color:var(--gold);font:11px var(--mono)}.search input{width:100%;border:0;outline:0;background:transparent;color:var(--paper);font-size:13px}.search input::placeholder{color:#928477}.chapter-list{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.chapter{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:15px;padding:19px 15px 19px 0;border-bottom:1px solid var(--line);transition:padding .2s,color .2s}.chapter:nth-child(odd){margin-right:35px}.chapter:nth-child(even){margin-left:35px}.chapter:hover{padding-left:8px;color:var(--gold2)}.chapter-no{font:9px var(--mono);color:var(--gold)}.chapter-name{font:500 clamp(18px,2.3vw,25px)/1.1 var(--serif)}.chapter-page{font:9px var(--mono);color:#8e8174}.empty{display:none;color:var(--muted);font-size:12px;padding:25px 0}.chapter-count{margin-top:24px;color:var(--muted);font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}
-.note-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,8vw,120px);margin-top:55px}.note{border-top:1px solid var(--line);padding-top:20px}.note .eyebrow{margin-bottom:20px}.note p{max-width:490px;color:#c5b8a8;font:400 17px/1.65 var(--serif)}.note p strong{color:var(--gold2);font-weight:500}
-.closing{background:radial-gradient(ellipse at 82% 55%,#a36b2b1c,transparent 32%),#120e0d}.closing .section-head{align-items:center}.closing-copy{max-width:700px}.closing-copy p{color:var(--muted);font-size:12px;line-height:1.9;margin:28px 0}.author{padding:44px 0;border-top:1px solid var(--line)}.author-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.author h3{font:500 34px var(--serif);margin:0}.author p{font-size:11px;color:var(--muted);margin:6px 0 0}.author a{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}.footer{padding:25px 0 35px;border-top:1px solid var(--line);color:#84796e;font:9px var(--mono);letter-spacing:.1em}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:22px;flex-wrap:wrap}.footer a:hover{color:var(--gold2)}
-@keyframes breath{0%,100%{opacity:.3}50%{opacity:.85}}
-@media(max-width:760px){.header{height:66px}.brand{font-size:16px}.links{gap:14px;font-size:8px}.links a:nth-child(2),.links a:nth-child(3){display:none}.hero{min-height:850px;min-height:100svh;background-position:60% center}.hero:before{background:linear-gradient(90deg,#100b0bf2,#100b0bc9 55%,#100b0b60),linear-gradient(0deg,#100d0d 0%,transparent 55%,#100d0d55)}.hero-inner{padding:125px 0 42px}.hero-kicker{font-size:8px}.hero-desc{font-size:12px;max-width:340px}.hero-index{bottom:42px}.section{padding:82px 0}.section-head,.passage-inner{grid-template-columns:1fr;gap:23px}.section h2{font-size:clamp(48px,12vw,76px)}.intro{font-size:20px;margin-top:20px}.origin-copy{margin:36px 0 0;grid-template-columns:1fr;gap:17px}.origin-copy p{font-size:11px}.passage blockquote{font-size:clamp(37px,9vw,54px)}.contents-top{display:block}.contents-top p{margin-top:18px}.search{margin-top:40px}.chapter-list{grid-template-columns:1fr}.chapter:nth-child(odd),.chapter:nth-child(even){margin:0}.chapter{padding:15px 0}.chapter-name{font-size:21px}.note-grid{grid-template-columns:1fr;gap:28px;margin-top:38px}.note p{font-size:16px}.author-inner{display:block}.author a{display:inline-block;margin-top:20px}.footer-inner{display:block}.footer-links{margin-top:15px;gap:14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
-
-/* Cover-led art direction: dark wall, illuminated threshold, distant tree and crescent */
-.hero{min-height:100svh;align-items:center;background:#100d0d;isolation:isolate}
-.hero:before{background:radial-gradient(ellipse at 74% 52%,#b77a3424 0%,transparent 34%),linear-gradient(90deg,#100d0d 0%,#100d0df2 34%,#100d0d88 61%,#100d0d22 100%)}
-.hero:after{background:radial-gradient(ellipse at 75% 53%,#e8ad5528,transparent 33%);mix-blend-mode:screen;animation:breath 8s ease-in-out infinite}
-.hero-inner{width:min(var(--max),calc(100% - var(--g)*2));margin:0 auto;padding:170px 0 90px;max-width:var(--max)}
-.hero-inner>*{max-width:58%}
-
-
-.hero-index{z-index:3}
-@media(max-width:760px){
- .hero{min-height:100svh;align-items:flex-end}
- .hero:before{background:linear-gradient(0deg,#100d0d 0%,#100d0de8 36%,#100d0d50 74%,#100d0d24 100%)}
- 
- .hero-inner{padding:55svh 0 62px}
- .hero-inner>*{max-width:100%}
- h1{font-size:clamp(88px,24vw,142px)}
- .subtitle{font-size:clamp(32px,9vw,48px);margin:22px 0 16px}
- .hero-desc{font-size:12px;max-width:390px}
- .hero-index{bottom:22px;right:0;font-size:8px}
-}
-
-.hero{min-height:100svh;align-items:center;background:#100d0d}
-.hero:before{background:radial-gradient(ellipse at 76% 50%,#b77a3433 0%,transparent 35%),linear-gradient(90deg,#100d0d 0%,#100d0de8 42%,#100d0d72 70%,#100d0d 100%)}
-.hero:after{background:radial-gradient(ellipse at 77% 48%,#e6b15b25,transparent 34%);mix-blend-mode:screen}
-.hero-inner{width:min(var(--max),calc(100% - var(--g)*2));margin:auto;padding:170px 0 90px}
-.hero-inner>*{max-width:57%}
-.hero-cover{position:absolute;z-index:1;right:clamp(34px,8vw,130px);top:50%;transform:translateY(-47%) rotate(1deg);width:min(30vw,390px);margin:0}
-.hero-cover img{display:block;width:100%;height:auto;max-height:78svh;object-fit:contain;border:1px solid #d5ad7040;box-shadow:0 35px 90px #000b,0 0 55px #d28a3b22;transition:transform .7s,box-shadow .7s}
-.hero-cover:hover img{transform:translateY(-8px) rotate(-1deg);box-shadow:0 45px 110px #000d,0 0 75px #d28a3b35}
-@media(max-width:760px){.hero{min-height:100svh;align-items:flex-end}.hero:before{background:linear-gradient(0deg,#100d0d 0%,#100d0df2 42%,#100d0d60 75%,#100d0d40 100%)}.hero-cover{width:min(43vw,190px);right:var(--g);top:88px;transform:none}.hero-cover img{max-height:34svh;box-shadow:0 20px 55px #000b}.hero-inner{padding:42svh 0 62px}.hero-inner>*{max-width:100%}.hero-index{bottom:22px;right:0;font-size:8px}}
-
-/* Final hero artwork: use the real project image already stored in the site root. */
-.hero{background:#100b0b url('/file_000000004e8081f48751edcbe049607b.png') center/cover no-repeat!important;isolation:isolate}
-.hero:before{background:linear-gradient(90deg,rgba(16,11,11,.97) 0%,rgba(16,11,11,.86) 31%,rgba(16,11,11,.28) 61%,rgba(16,11,11,.08) 100%),linear-gradient(0deg,rgba(16,13,13,.86) 0%,transparent 34%,rgba(16,13,13,.2) 100%)!important}
-.hero-inner{max-width:var(--max)!important}
-.hero-inner>*{max-width:54%}
-@media(max-width:760px){
- .hero{background-position:62% center!important}
- .hero:before{background:linear-gradient(0deg,rgba(16,13,13,.98) 0%,rgba(16,13,13,.78) 42%,rgba(16,13,13,.2) 100%)!important}
- .hero-inner{padding:48svh 0 58px!important}
- .hero-inner>*{max-width:100%}
-}
-
-/* Art-directed landing page: crop the actual project artwork, not the mockup typography. */
-body{background:#100908;color:#eee3d2;font-family:'Manrope',sans-serif}
-.header{position:absolute;height:86px}
-.nav{border-bottom:1px solid rgba(220,177,106,.28)}
-.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;letter-spacing:.24em;color:#e8c17d}
-.links{font-size:10px;letter-spacing:.16em}
-.links .buy{background:rgba(18,10,7,.28);border-color:#c89a55;color:#f1ce91}
-.hero{
- min-height:100svh;align-items:center;isolation:isolate;
- background:#160b08 url('/file_000000004e8081f48751edcbe049607b.png') right center/auto 142% no-repeat!important;
-}
-.hero:before{
- background:linear-gradient(90deg,rgba(13,8,7,.98) 0%,rgba(13,8,7,.93) 25%,rgba(13,8,7,.63) 43%,rgba(13,8,7,.08) 72%,rgba(13,8,7,.08) 100%),linear-gradient(0deg,rgba(13,8,7,.72),transparent 30%)!important;
-}
-.hero:after{background:radial-gradient(ellipse at 76% 57%,rgba(231,164,76,.18),transparent 34%);mix-blend-mode:screen}
-.hero-inner{padding:170px 0 110px;max-width:var(--max)}
-.hero-inner>*{max-width:49%}
-.hero-kicker{font:10px var(--mono);letter-spacing:.22em;color:#d9ad6c;margin-bottom:38px}
-h1{font:500 clamp(112px,17vw,236px)/.72 'Cormorant Garamond',Georgia,serif;letter-spacing:-.065em;color:#f2e6d4}
-h1 span{color:#d5a35d}
-.subtitle{font:500 clamp(36px,5vw,68px)/.98 'Cormorant Garamond',Georgia,serif;letter-spacing:.01em;color:#e9d8bd;margin:38px 0 24px}
-.hero-desc{font-size:13px;line-height:2;color:#d5c6b3;max-width:410px}
-.btn{font:10px var(--mono);letter-spacing:.15em;padding:16px 21px}
-.btn.primary{background:linear-gradient(135deg,#e7bd77,#b77b35);border-color:#d6a45e;color:#21140b}
-.section{background:#100d0c}
-.section h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.035em}
-.section h2 em{color:#d7ad70}
-.intro{font-family:'Cormorant Garamond',Georgia,serif;color:#d7c8b5}
-.origin-copy p,.note p,.closing-copy p{font-family:'Manrope',sans-serif;line-height:2}
-.passage{background:linear-gradient(110deg,#21140f,#110d0b 70%);border-color:#c89a5533}
-.passage blockquote{font-family:'Cormorant Garamond',Georgia,serif}
-.contents{background:#17110e}
-.chapter{border-color:rgba(201,157,94,.22)}
-.chapter-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(21px,2.4vw,29px)}
-.chapter:hover{color:#efc989}
-.search{border-color:#b9874c}
-.search input{font-family:'Manrope',sans-serif}
-.closing{background:radial-gradient(ellipse at 80% 55%,rgba(171,105,42,.16),transparent 38%),#120d0b}
-.author,.footer{background:#0d0a09}
-@media(max-width:760px){
- .header{height:66px}
- .hero{min-height:100svh;align-items:flex-end;background-size:auto 105%!important;background-position:72% center!important}
- .hero:before{background:linear-gradient(0deg,rgba(13,8,7,.98) 0%,rgba(13,8,7,.88) 38%,rgba(13,8,7,.32) 75%,rgba(13,8,7,.16) 100%)!important}
- .hero-inner{padding:0 0 70px}
- .hero-inner>*{max-width:100%}
- .hero-kicker{margin-bottom:24px}
- h1{font-size:clamp(92px,24vw,140px)}
- .subtitle{font-size:clamp(35px,10vw,50px);margin:26px 0 16px}
- .hero-desc{max-width:340px}
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+    body { min-height: 100vh; }
+  </style>
 </head>
-<body id="top">
-<header class="header"><nav class="nav wrap" aria-label="Головна навігація"><a class="brand" href="#top">САД</a><div class="links"><a href="#about">Про книгу</a><a href="#contents">Зміст</a><a href="#author">Автор</a><a class="buy" href="#read">Знайти книгу ↗</a></div></nav></header>
-<main>
-<section class="hero" aria-label="САД. Між поясненням і сумнівом"><div class="wrap hero-inner"><div class="hero-kicker eyebrow">Філософська притча <span>·</span> Віталій Мігович</div><h1>САД<span>.</span></h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="hero-desc">Книга про пізнання, межі, свободу та відповідальність за власні пояснення світу.</p><div class="hero-actions"><a class="btn primary" href="#contents">Переглянути зміст <span>↓</span></a><a class="btn" href="#about">Увійти в розмову <span>↘</span></a></div></div><div class="hero-index">35 РОЗДІЛІВ · ФІЛОСОФСЬКА ПРИТЧА</div></section>
-<section class="section" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">01 / Про книгу</div><div><h2>Сад — це не відповідь.<br><em>Це початок питання.</em></h2><p class="intro">Спочатку людина опиняється всередині світу, меж якого не обирала. Потім починає помічати самі межі — і питати, хто їх провів, що вони захищають і чи можна їх переступити.</p></div></div><div class="origin-copy"><p>«САД» — <strong>філософська притча</strong>, а не історична хроніка чи підручник. Її персонажі й сцени узагальнені та вигадані.</p><p>Історичні, наукові й технологічні явища стають опорами для роздуму. Факти слід відрізняти від авторських висновків: саме висновки, а не остаточні відповіді, є предметом цієї книги.</p></div></div></section>
-<section class="passage"><div class="wrap passage-inner"><div class="eyebrow">02 / Початок</div><div><blockquote>«Свободу людина починає відчувати лише тоді, коли перед нею з’являється те, чого робити не можна».</blockquote><cite>Із першого розділу «САД»</cite></div></div></section>
-<section class="section contents" id="contents"><div class="wrap"><div class="contents-top"><div><div class="eyebrow">03 / Зміст книги</div><h2 style="margin-top:20px">Тридцять п’ять<br><em>кроків назовні.</em></h2></div><p>Від першої межі — до повернення. Знайди розділ за назвою або переглянь послідовність книги.</p></div><label class="search"><span>⌕</span><input id="chapterSearch" type="search" placeholder="Знайти розділ за назвою…" autocomplete="off" aria-label="Пошук розділу"></label><div class="chapter-list" id="chapterList">
-<div class="chapter" data-search="сад"><span class="chapter-no">I</span><span class="chapter-name">САД</span><span class="chapter-page">05</span></div>
-<div class="chapter" data-search="пізнання"><span class="chapter-no">II</span><span class="chapter-name">ПІЗНАННЯ</span><span class="chapter-page">07</span></div>
-<div class="chapter" data-search="форма"><span class="chapter-no">III</span><span class="chapter-name">ФОРМА</span><span class="chapter-page">18</span></div>
-<div class="chapter" data-search="завтра"><span class="chapter-no">IV</span><span class="chapter-name">ЗАВТРА</span><span class="chapter-page">31</span></div>
-<div class="chapter" data-search="слід"><span class="chapter-no">V</span><span class="chapter-name">СЛІД</span><span class="chapter-page">42</span></div>
-<div class="chapter" data-search="дар"><span class="chapter-no">VI</span><span class="chapter-name">ДАР</span><span class="chapter-page">50</span></div>
-<div class="chapter" data-search="провина"><span class="chapter-no">VII</span><span class="chapter-name">ПРОВИНА</span><span class="chapter-page">56</span></div>
-<div class="chapter" data-search="перевірка"><span class="chapter-no">VIII</span><span class="chapter-name">ПЕРЕВІРКА</span><span class="chapter-page">67</span></div>
-<div class="chapter" data-search="борг"><span class="chapter-no">IX</span><span class="chapter-name">БОРГ</span><span class="chapter-page">80</span></div>
-<div class="chapter" data-search="ім'я ім’я"><span class="chapter-no">X</span><span class="chapter-name">ІМ’Я</span><span class="chapter-page">94</span></div>
-<div class="chapter" data-search="бог"><span class="chapter-no">XI</span><span class="chapter-name">БОГ</span><span class="chapter-page">107</span></div>
-<div class="chapter" data-search="посередник"><span class="chapter-no">XII</span><span class="chapter-name">ПОСЕРЕДНИК</span><span class="chapter-page">119</span></div>
-<div class="chapter" data-search="закон"><span class="chapter-no">XIII</span><span class="chapter-name">ЗАКОН</span><span class="chapter-page">132</span></div>
-<div class="chapter" data-search="совість"><span class="chapter-no">XIV</span><span class="chapter-name">СОВІСТЬ</span><span class="chapter-page">148</span></div>
-<div class="chapter" data-search="внутрішнє дзеркало"><span class="chapter-no">XV</span><span class="chapter-name">ВНУТРІШНЄ ДЗЕРКАЛО</span><span class="chapter-page">162</span></div>
-<div class="chapter" data-search="натовп"><span class="chapter-no">XVI</span><span class="chapter-name">НАТОВП</span><span class="chapter-page">178</span></div>
-<div class="chapter" data-search="сумнів"><span class="chapter-no">XVII</span><span class="chapter-name">СУМНІВ</span><span class="chapter-page">192</span></div>
-<div class="chapter" data-search="гори"><span class="chapter-no">XVIII</span><span class="chapter-name">ГОРИ</span><span class="chapter-page">203</span></div>
-<div class="chapter" data-search="небо"><span class="chapter-no">XIX</span><span class="chapter-name">НЕБО</span><span class="chapter-page">220</span></div>
-<div class="chapter" data-search="око"><span class="chapter-no">XX</span><span class="chapter-name">ОКО</span><span class="chapter-page">232</span></div>
-<div class="chapter" data-search="межа"><span class="chapter-no">XXI</span><span class="chapter-name">МЕЖА</span><span class="chapter-page">252</span></div>
-<div class="chapter" data-search="міра"><span class="chapter-no">XXII</span><span class="chapter-name">МІРА</span><span class="chapter-page">269</span></div>
-<div class="chapter" data-search="модель"><span class="chapter-no">XXIII</span><span class="chapter-name">МОДЕЛЬ</span><span class="chapter-page">285</span></div>
-<div class="chapter" data-search="мова"><span class="chapter-no">XXIV</span><span class="chapter-name">МОВА</span><span class="chapter-page">298</span></div>
-<div class="chapter" data-search="знак"><span class="chapter-no">XXV</span><span class="chapter-name">ЗНАК</span><span class="chapter-page">318</span></div>
-<div class="chapter" data-search="код"><span class="chapter-no">XXVI</span><span class="chapter-name">КОД</span><span class="chapter-page">330</span></div>
-<div class="chapter" data-search="машина"><span class="chapter-no">XXVII</span><span class="chapter-name">МАШИНА</span><span class="chapter-page">344</span></div>
-<div class="chapter" data-search="інформація"><span class="chapter-no">XXVIII</span><span class="chapter-name">ІНФОРМАЦІЯ</span><span class="chapter-page">356</span></div>
-<div class="chapter" data-search="образ"><span class="chapter-no">XXIX</span><span class="chapter-name">ОБРАЗ</span><span class="chapter-page">363</span></div>
-<div class="chapter" data-search="межа мови"><span class="chapter-no">XXX</span><span class="chapter-name">МЕЖА МОВИ</span><span class="chapter-page">373</span></div>
-<div class="chapter" data-search="я"><span class="chapter-no">XXXI</span><span class="chapter-name">Я</span><span class="chapter-page">388</span></div>
-<div class="chapter" data-search="ми"><span class="chapter-no">XXXII</span><span class="chapter-name">МИ</span><span class="chapter-page">403</span></div>
-<div class="chapter" data-search="любов"><span class="chapter-no">XXXIII</span><span class="chapter-name">ЛЮБОВ</span><span class="chapter-page">411</span></div>
-<div class="chapter" data-search="повернення"><span class="chapter-no">XXXIV</span><span class="chapter-name">ПОВЕРНЕННЯ</span><span class="chapter-page">429</span></div>
-<div class="chapter" data-search="епілог"><span class="chapter-no">XXXV</span><span class="chapter-name">ЕПІЛОГ</span><span class="chapter-page">443</span></div>
-</div><div class="empty" id="emptyState">Розділів за цим запитом не знайдено.</div><div class="chapter-count" id="chapterCount">35 РОЗДІЛІВ · ПРИМІТКИ Й ДЖЕРЕЛА НАПРИКІНЦІ</div></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><div class="eyebrow">04 / Примітка автора</div><div><h2>Не готова система.<br><em>Простір для перевірки.</em></h2><p class="intro">Книга не просить прийняти її висновки як остаточні. Вона пропонує пройти шлях аргументів і залишити за читачем право на власне судження.</p></div></div><div class="note-grid"><article class="note"><div class="eyebrow">Факти й висновки</div><p>Історичні, наукові й технологічні явища в тексті — <strong>опори для філософського роздуму</strong>. Авторські висновки не слід плутати з установленими фактами.</p></article><article class="note"><div class="eyebrow">Образ Саду</div><p>Образ Саду — мова цієї книги, а не твердження, що всі культури пізнавали світ однаково. У розділі «Гори» поруч із ним звучить інша історія.</p></article></div></div></section>
-<section class="section closing" id="read"><div class="wrap section-head"><div class="eyebrow">05 / Продовжити читання</div><div class="closing-copy"><h2>Відкрити книгу.<br><em>Не закривати питання.</em></h2><p>«САД. Між поясненням і сумнівом» — філософська притча Віталія Міговича.</p><a class="btn primary" href="https://play.google.com/store/search?q=%D0%A1%D0%90%D0%94%20%D0%92%D1%96%D1%82%D0%B0%D0%BB%D1%96%D0%B9%20%D0%9C%D1%96%D0%B3%D0%BE%D0%B2%D0%B8%D1%87&c=books" target="_blank" rel="noopener">Знайти книгу в Google Play <span>↗</span></a></div></div></section>
-<section class="author" id="author"><div class="wrap author-inner"><div><h3>Віталій Мігович</h3><p>Автор книги «САД. Між поясненням і сумнівом».</p></div><a href="author.html">Сторінка автора ↗</a></div></section>
-</main>
-<footer class="footer"><div class="wrap footer-inner"><span>© Віталій Мігович</span><div class="footer-links"><a href="author.html">Автор</a><a href="index.html">Штурвал</a><a href="privacy.html">Конфіденційність</a><a href="#top">На початок ↑</a></div></div></footer>
-<script>
-(()=>{const input=document.getElementById('chapterSearch');const chapters=[...document.querySelectorAll('.chapter')];const empty=document.getElementById('emptyState');const count=document.getElementById('chapterCount');input.addEventListener('input',()=>{const q=input.value.trim().toLocaleLowerCase('uk');let shown=0;for(const item of chapters){const hay=(item.dataset.search+' '+item.textContent).toLocaleLowerCase('uk');const match=hay.includes(q);item.hidden=!match;if(match)shown++}empty.style.display=shown?'none':'block';count.textContent=`${shown} ІЗ 35 РОЗДІЛІВ`;});})();
-</script>
-</body></html>
+<body></body>
+</html>
