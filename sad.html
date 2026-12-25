@@ -2,149 +2,90 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100907">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#120907">
 <title>САД — Віталій Мігович</title>
-<meta name="description" content="САД. Між поясненням і сумнівом — філософська притча Віталія Міговича про межі, пізнання, віру, мову та людський вибір.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="САД — Віталій Мігович">
-<meta property="og:description" content="Між поясненням і сумнівом. Філософська притча.">
-<meta property="og:image" content="https://shturval-book.pages.dev/images/sad-garden-gate.webp">
+<meta name="description" content="САД. Між поясненням і сумнівом — філософська притча Віталія Міговича.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#f3eee5;--muted:#c0b4a5;--gold:#d8b77a;--gold2:#f0d7a4;--night:#100907;--line:rgba(222,190,135,.24);--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",Arial,sans-serif}
+:root{--bg:#120907;--paper:#e9dfcf;--muted:#a99b89;--gold:#c9a56c;--line:rgba(201,165,108,.28);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:86px}
-body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-button{font:inherit}
-.wrap{width:min(1220px,calc(100% - 88px));margin:auto}
-.site-header{position:absolute;z-index:10;inset:0 0 auto;height:92px;border-bottom:1px solid rgba(255,255,255,.09)}
-.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between}
-.wordmark{font-family:var(--serif);font-size:27px;letter-spacing:.24em;color:var(--gold2);font-weight:600}
-.nav{display:flex;align-items:center;gap:38px;font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:#e3d8c8}
-.nav a{transition:color .25s}.nav a:hover{color:var(--gold2)}
-.nav .nav-cta{padding:12px 17px;border:1px solid var(--line);color:var(--gold2)}
-.hero{min-height:790px;height:min(100svh,980px);max-height:1050px;position:relative;display:flex;align-items:center;isolation:isolate;overflow:hidden;background:#160b08}
-.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url('/images/sad-garden-gate.webp') center 53%/cover no-repeat;transform:scale(1.015)}
-.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,7,6,.96) 0%,rgba(13,7,6,.82) 32%,rgba(13,7,6,.26) 67%,rgba(13,7,6,.12) 100%),linear-gradient(0deg,rgba(10,6,5,.75),transparent 28%,rgba(10,6,5,.35))}
-.hero-copy{padding-top:90px;max-width:620px}
-.eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold);font-size:10px;letter-spacing:.28em;text-transform:uppercase}
-.eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
-h1{font-family:var(--serif);font-weight:500;font-size:clamp(100px,15vw,190px);line-height:.73;letter-spacing:.035em;margin:36px 0 25px;color:#f1dfbd;text-shadow:0 8px 55px #0008}
-.subtitle{font-family:var(--serif);font-size:clamp(22px,3vw,34px);line-height:1.13;letter-spacing:.16em;text-transform:uppercase;color:#ead6b4;max-width:460px;margin:0 0 24px}
-.author{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#d4c3a9;margin:0}
-.hero-bottom{position:absolute;bottom:40px;left:0;right:0;display:flex;align-items:center;justify-content:space-between;color:#c5b49b;font-size:9px;letter-spacing:.22em;text-transform:uppercase}
-.scroll-mark{display:flex;align-items:center;gap:14px}.scroll-mark:before{content:"";width:44px;height:1px;background:var(--gold)}
-.section{position:relative;padding:130px 0}
-.section-label{font-size:9px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold);margin-bottom:30px}
-.section-label:before{content:"";display:inline-block;width:28px;height:1px;background:var(--gold);vertical-align:middle;margin:0 13px 3px 0}
-.about{background:linear-gradient(120deg,#17100d,#0d0908 70%)}
-.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:100px;align-items:start}
-.about h2,.fragment h2,.author-section h2{font-family:var(--serif);font-size:clamp(48px,6.2vw,82px);font-weight:400;line-height:.98;margin:0;letter-spacing:-.02em}
-.about-copy{max-width:650px}
-.about-copy p{font-size:16px;line-height:1.95;color:#c8bdae;margin:0 0 22px}
-.about-copy .lead{font-family:var(--serif);font-size:29px;line-height:1.3;color:#f0e5d4}
-.fragment{background:#0b0807;overflow:hidden}
-.fragment:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 50%,rgba(122,63,29,.19),transparent 55%),linear-gradient(90deg,#0b0807,#120b08);pointer-events:none}
-.fragment-inner{position:relative;max-width:900px;margin:auto;text-align:center}
-.fragment .section-label{margin-bottom:38px}
-.fragment blockquote{font-family:var(--serif);font-size:clamp(32px,4.7vw,58px);line-height:1.2;font-weight:400;color:#ead8ba;margin:0 auto 34px;max-width:850px}
-.fragment .source{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:#9b8464}
-.author-section{background:#15100d;border-top:1px solid rgba(255,255,255,.05)}
-.author-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center}
-.author-mark{font-family:var(--serif);font-size:clamp(52px,7vw,90px);line-height:.9;color:rgba(220,185,126,.23);letter-spacing:.08em}
-.author-section p{max-width:580px;font-size:15px;line-height:1.9;color:#c3b8aa}
-footer{padding:30px 0;border-top:1px solid var(--line);background:#0b0807}
-.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#8f8272;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
-.footer-title{font-family:var(--serif);font-size:18px;letter-spacing:.2em;color:#c9a96f}
+.shell{width:min(1320px,calc(100% - 104px));margin:auto}
+header{height:82px;position:absolute;z-index:5;inset:0 0 auto;border-bottom:1px solid rgba(233,223,207,.12)}
+.header{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{font:500 25px var(--serif);letter-spacing:.28em;color:#e3c18a}
+nav{display:flex;gap:38px;align-items:center}
+nav a{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:#c5b8a6;transition:color .2s}
+nav a:hover{color:#f2d6a5}
+.hero{min-height:760px;height:100svh;max-height:1020px;position:relative;overflow:hidden;display:flex;align-items:center;background:radial-gradient(ellipse at 74% 44%,#3a160d 0,#1d0d09 29%,#120907 65%)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(104deg,transparent 0 94px,rgba(218,164,92,.035) 95px,transparent 97px),linear-gradient(180deg,transparent 65%,rgba(0,0,0,.5))}
+.scene{position:absolute;right:0;top:0;width:58%;height:100%;overflow:hidden;pointer-events:none}
+.wall{position:absolute;right:8%;top:13%;width:65%;height:72%;border:1px solid rgba(190,119,57,.22);border-radius:48% 0 0 0;transform:skewY(-7deg);background:linear-gradient(110deg,rgba(68,28,18,.08),rgba(92,37,20,.26) 52%,rgba(10,6,5,.2));box-shadow:inset 18px 0 55px rgba(0,0,0,.35),0 0 90px rgba(111,47,19,.12)}
+.light{position:absolute;right:24%;top:0;height:88%;width:clamp(34px,5vw,76px);background:linear-gradient(90deg,rgba(219,133,54,.05),rgba(255,195,102,.72) 48%,#ffe2a1 52%,rgba(210,119,45,.12));filter:blur(.4px);box-shadow:0 0 34px 12px rgba(236,151,66,.3),0 0 110px 48px rgba(202,104,34,.13)}
+.light:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(255,223,161,.3) 68%,transparent)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.3)),repeating-linear-gradient(170deg,transparent 0 45px,rgba(224,159,91,.08) 46px,transparent 48px)}
+.roots{position:absolute;right:20%;bottom:16%;width:53%;height:43%;opacity:.75}
+.roots path{fill:none;stroke:#b8793e;stroke-width:1.15;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(227,139,62,.45))}
+.sprout{position:absolute;right:21%;bottom:17%;width:44px;height:68px}
+.sprout:before{content:"";position:absolute;left:21px;bottom:0;width:1px;height:45px;background:#a9a16c;transform:rotate(8deg);transform-origin:bottom}
+.sprout i{position:absolute;display:block;width:19px;height:10px;border:1px solid #9a9c5e;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#78804d,#252c1d)}
+.sprout i:first-child{left:2px;top:17px;transform:rotate(20deg)}
+.sprout i:last-child{right:0;top:5px;transform:rotate(-25deg)}
+.hero-content{position:relative;z-index:2;padding-top:68px;max-width:670px}
+.kicker,.eyebrow{font-size:9px;letter-spacing:.31em;text-transform:uppercase;color:var(--gold)}
+.kicker{display:flex;align-items:center;gap:15px}
+.kicker:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font:300 clamp(112px,17vw,224px)/.72 var(--serif);letter-spacing:.015em;margin:40px 0 26px;color:#e9c88f}
+.subtitle{font:400 clamp(23px,3vw,37px)/1.08 var(--serif);letter-spacing:.13em;text-transform:uppercase;color:#eadcc7;margin:0 0 24px}
+.byline{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#b9a991}
+.hero-foot{position:absolute;bottom:35px;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;color:#a9977e;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.rule{display:flex;align-items:center;gap:12px}.rule:before{content:"";width:38px;height:1px;background:var(--gold)}
+section{position:relative}
+.intro{padding:145px 0 150px;background:#e8dfd1;color:#21150f}
+.intro-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:11%;align-items:start}
+.eyebrow.dark{color:#80613b}
+.intro h2{font:400 clamp(48px,6.6vw,86px)/.91 var(--serif);letter-spacing:-.025em;margin:27px 0 0}
+.intro-copy{padding-top:48px;max-width:620px}
+.intro-copy p{font-size:15px;line-height:2;color:#5d5145;margin:0 0 22px}
+.intro-copy .opening{font:400 29px/1.35 var(--serif);color:#2c1d14}
+.passage{padding:140px 0 150px;text-align:center;background:radial-gradient(ellipse at 50% 50%,#2a130c 0,#120907 67%)}
+.passage-inner{max-width:880px;margin:auto}
+.passage .eyebrow{margin-bottom:40px}
+blockquote{margin:0;font:400 clamp(34px,5vw,64px)/1.17 var(--serif);color:#e8d4b4}
+.passage small{display:block;margin-top:35px;color:#9e8057;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
+.author{padding:112px 0;border-top:1px solid var(--line);background:#170d09}
+.author-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center}
+.author-name{font:400 clamp(48px,7vw,88px)/.85 var(--serif);color:#c6a16b;letter-spacing:.03em}
+.author-copy h2{font:400 42px var(--serif);margin:18px 0}
+.author-copy p{max-width:490px;color:#b7a995;font-size:13px;line-height:1.9}
+footer{padding:25px 0;border-top:1px solid rgba(233,223,207,.1);color:#887b6a}
+.foot{display:flex;justify-content:space-between;gap:20px;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
 @media(max-width:760px){
- .wrap{width:min(100% - 42px,600px)}
- .site-header{height:72px}.wordmark{font-size:23px}
- .nav{gap:17px;font-size:9px;letter-spacing:.1em}.nav .nav-cta{display:none}
- .hero{min-height:740px;height:100svh;max-height:900px}
- .hero:before{background-position:58% center}
- .hero:after{background:linear-gradient(90deg,rgba(13,7,6,.88),rgba(13,7,6,.38)),linear-gradient(0deg,rgba(10,6,5,.8),transparent 48%,rgba(10,6,5,.22))}
- .hero-copy{padding-top:55px}.eyebrow{font-size:9px}
- h1{font-size:clamp(94px,24vw,150px);margin:32px 0 23px}
- .subtitle{font-size:23px;max-width:340px;letter-spacing:.12em}
- .hero-bottom{bottom:25px;font-size:8px}
- .section{padding:88px 0}
- .about-grid,.author-grid{grid-template-columns:1fr;gap:34px}
- .about h2,.fragment h2,.author-section h2{font-size:58px}
- .about-copy p{font-size:14px}
- .about-copy .lead{font-size:25px}
- .fragment blockquote{font-size:36px}
- .author-mark{font-size:66px}
- .footer-inner{align-items:flex-start;flex-direction:column;gap:12px}
+.shell{width:calc(100% - 42px)}header{height:68px}nav{gap:17px}nav a{font-size:8px;letter-spacing:.1em}
+.hero{min-height:720px}.scene{width:100%;opacity:.66}.wall{right:-10%;width:88%;top:18%}.light{right:20%;height:84%}.roots{right:14%;width:75%}.sprout{right:15%}
+.hero-content{padding-top:55px}h1{font-size:clamp(105px,25vw,165px)}.subtitle{font-size:24px}.hero-foot{bottom:24px;font-size:8px}
+.intro{padding:88px 0}.intro-grid,.author-grid{grid-template-columns:1fr;gap:28px}.intro h2{font-size:62px}.intro-copy{padding-top:0}.intro-copy .opening{font-size:25px}
+.passage{padding:95px 0}.author{padding:80px 0}.author-name{font-size:68px}.foot{flex-direction:column}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="site-header">
- <div class="wrap header-inner">
-  <a class="wordmark" href="#top" aria-label="САД — на початок">САД</a>
-  <nav class="nav" aria-label="Головна навігація">
-   <a href="#book">Книга</a>
-   <a href="#author">Автор</a>
-  </nav>
- </div>
-</header>
+<header><div class="shell header"><a class="brand" href="#top">САД</a><nav aria-label="Навігація"><a href="#book">Про книгу</a><a href="#author">Автор</a></nav></div></header>
 <main id="top">
- <section class="hero" aria-labelledby="main-title">
-  <div class="wrap">
-   <div class="hero-copy">
-    <div class="eyebrow">Філософська притча</div>
-    <h1 id="main-title">САД</h1>
-    <p class="subtitle">Між поясненням<br>і сумнівом</p>
-    <p class="author">Віталій Мігович</p>
-   </div>
-  </div>
-  <div class="wrap hero-bottom">
-   <span>Книга про людину та межі її світу</span>
-   <a class="scroll-mark" href="#book">Увійти в Сад</a>
-  </div>
- </section>
- <section class="section about" id="book">
-  <div class="wrap about-grid">
-   <div>
-    <div class="section-label">Про книгу</div>
-    <h2>Світ не<br>закінчується<br>там, де ми<br>його пояснили.</h2>
-   </div>
-   <div class="about-copy">
-    <p class="lead">Людина живе всередині світу, який сама навчилася називати, вимірювати й пояснювати.</p>
-    <p>«САД» — філософська притча про те, як народжуються межі, правила, віра, знання та уявлення про себе. Від першого забороненого дерева — до мови, знаків і машин — книга простежує, як людські пояснення поступово стають частиною самої реальності.</p>
-    <p>Це не підручник і не спроба дати остаточні відповіді. Історії та образи тут стають приводом зупинитися, перевірити власні переконання й побачити те, що зазвичай залишається за межами звичного погляду.</p>
-   </div>
-  </div>
- </section>
- <section class="section fragment">
-  <div class="wrap fragment-inner">
-   <div class="section-label">Зі сторінок книги</div>
-   <blockquote>«Свободу людина починає відчувати лише тоді, коли перед нею з’являється те, чого робити не можна».</blockquote>
-   <div class="source">САД · Віталій Мігович</div>
-  </div>
- </section>
- <section class="section author-section" id="author">
-  <div class="wrap author-grid">
-   <div class="author-mark">ВІТАЛІЙ<br>МІГОВИЧ</div>
-   <div>
-    <div class="section-label">Автор</div>
-    <h2>Віталій Мігович</h2>
-    <p>«САД. Між поясненням і сумнівом» — авторська філософська притча, у якій головним залишається не готовий висновок, а шлях до запитання.</p>
-   </div>
-  </div>
- </section>
+<section class="hero">
+<div class="scene" aria-hidden="true"><div class="wall"></div><div class="light"></div><svg class="roots" viewBox="0 0 520 330" preserveAspectRatio="none"><path d="M500 325 C420 275 395 230 330 210 S230 185 185 130 S95 80 20 12"/><path d="M500 325 C430 290 400 270 355 260 S265 250 220 205 S120 165 65 118"/><path d="M500 325 C440 265 420 215 405 170 S355 105 330 20"/><path d="M440 285 C390 235 355 220 300 225 S215 250 160 295"/><path d="M365 260 C340 220 330 175 290 145 S225 110 210 45"/><path d="M330 210 C295 180 260 175 235 150 S185 100 170 65"/><path d="M405 170 C370 150 345 125 330 80"/><path d="M220 205 C185 190 150 185 125 155"/></svg><div class="sprout"><i></i><i></i></div><div class="floor"></div></div>
+<div class="shell"><div class="hero-content"><div class="kicker">Філософська притча</div><h1>САД</h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="byline">Віталій Мігович</p></div></div>
+<div class="shell hero-foot"><span>Книга про межі людського світу</span><a class="rule" href="#book">Про книгу</a></div>
+</section>
+<section class="intro" id="book"><div class="shell intro-grid"><div><div class="eyebrow dark">Задум книги</div><h2>Межа —<br>не завжди<br>кінець світу.</h2></div><div class="intro-copy"><p class="opening">Людина пояснює світ, щоб у ньому жити. Але кожне пояснення водночас відкриває одне й приховує інше.</p><p>«САД» — філософська притча про те, як людина створює межі, називає речі, будує правила й поступово починає сприймати власні пояснення як саму реальність.</p><p>Це книга не про готові відповіді. Вона запрошує придивитися до того, як виникають наші переконання, що ми вважаємо очевидним і де проходить межа між знанням та сумнівом.</p></div></div></section>
+<section class="passage"><div class="shell passage-inner"><div class="eyebrow">Початок</div><blockquote>«Спочатку він створив світ.<br>Світ був великий, тому в ньому важко було щось назвати своїм.<br>Тоді він відділив від світу Сад».</blockquote><small>САД · Віталій Мігович</small></div></section>
+<section class="author" id="author"><div class="shell author-grid"><div class="author-name">Віталій<br>Мігович</div><div class="author-copy"><div class="eyebrow">Автор</div><h2>САД. Між поясненням і сумнівом</h2><p>Філософська притча про вибір, пізнання, межу та відповідальність. Історії й образи книги — простір для роздуму, а не інструкція з готовими висновками.</p></div></div></section>
 </main>
-<footer>
- <div class="wrap footer-inner">
-  <span class="footer-title">САД</span>
-  <span>Віталій Мігович · © 2026</span>
-  <a href="#top">На початок ↑</a>
- </div>
-</footer>
-</body>
-</html>
+<footer><div class="shell foot"><span>САД — Віталій Мігович</span><span>© 2026</span></div></footer>
+</body></html>
