@@ -10,50 +10,50 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#120907;--paper:#e9dfcf;--muted:#a99b89;--gold:#c9a56c;--line:rgba(201,165,108,.28);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif}
+:root{--bg:#eee5d4;--paper:#29251f;--muted:#756b5c;--gold:#92703c;--line:rgba(103,78,43,.24);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .shell{width:min(1320px,calc(100% - 104px));margin:auto}
-header{height:82px;position:absolute;z-index:5;inset:0 0 auto;border-bottom:1px solid rgba(233,223,207,.12)}
+header{height:82px;position:absolute;z-index:5;inset:0 0 auto;border-bottom:1px solid rgba(73,54,31,.18)}
 .header{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{font:500 25px var(--serif);letter-spacing:.28em;color:#e3c18a}
-nav{display:flex;gap:38px;align-items:center}nav .nav-buy{padding:13px 18px;border:1px solid rgba(218,184,126,.55);color:#e5c58e}
-nav a{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:#c5b8a6;transition:color .2s}
-nav a:hover{color:#f2d6a5}
-.hero{min-height:760px;height:100svh;max-height:1020px;position:relative;overflow:hidden;display:flex;align-items:center;background:radial-gradient(ellipse at 74% 44%,#3a160d 0,#1d0d09 29%,#120907 65%)}
-.hero:before{content:"";position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(104deg,transparent 0 94px,rgba(218,164,92,.035) 95px,transparent 97px),linear-gradient(180deg,transparent 65%,rgba(0,0,0,.5))}
+.brand{font:500 25px var(--serif);letter-spacing:.28em;color:#80602f}
+nav{display:flex;gap:38px;align-items:center}nav .nav-buy{padding:13px 18px;border:1px solid rgba(128,96,47,.55);color:#74552c}
+nav a{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:#655b4e;transition:color .2s}
+nav a:hover{color:#9a7138}
+.hero{min-height:760px;height:100svh;max-height:1020px;position:relative;overflow:hidden;display:flex;align-items:center;background:radial-gradient(ellipse at 78% 48%,#d9c7a8 0,#eee5d4 52%,#f4eddf 100%)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.55;background:radial-gradient(ellipse at 80% 42%,rgba(255,255,255,.55),transparent 42%),repeating-linear-gradient(0deg,transparent 0 5px,rgba(91,70,42,.025) 6px,transparent 7px)}
 .scene{position:absolute;right:0;top:0;width:62%;height:100%;overflow:hidden;pointer-events:none;mask-image:linear-gradient(90deg,transparent 0%,#000 20%)}
-.wall{position:absolute;right:5%;top:9%;width:72%;height:78%;border:1px solid rgba(190,119,57,.25);border-radius:48% 0 0 0;transform:skewY(-7deg);background:repeating-linear-gradient(0deg,transparent 0 68px,rgba(202,157,103,.045) 69px,transparent 70px),repeating-linear-gradient(90deg,transparent 0 92px,rgba(202,157,103,.035) 93px,transparent 94px),linear-gradient(110deg,rgba(68,28,18,.08),rgba(92,37,20,.3) 52%,rgba(10,6,5,.2));box-shadow:inset 18px 0 55px rgba(0,0,0,.35),0 0 90px rgba(111,47,19,.12)}
-.light{position:absolute;right:24%;top:0;height:88%;width:clamp(34px,5vw,76px);background:linear-gradient(90deg,rgba(219,133,54,.05),rgba(255,195,102,.72) 48%,#ffe2a1 52%,rgba(210,119,45,.12));filter:blur(.4px);box-shadow:0 0 34px 12px rgba(236,151,66,.3),0 0 110px 48px rgba(202,104,34,.13)}
+.wall{position:absolute;right:7%;top:17%;width:66%;height:70%;border:2px solid rgba(91,75,52,.52);border-bottom:0;border-radius:49% 49% 0 0;transform:none;background:linear-gradient(90deg,rgba(92,80,61,.2),rgba(242,231,207,.7) 48%,rgba(102,88,65,.2)),repeating-linear-gradient(0deg,transparent 0 72px,rgba(78,66,47,.12) 73px,transparent 75px);box-shadow:inset 0 0 70px rgba(66,53,35,.23),0 0 70px rgba(101,77,43,.12)}
+.light{position:absolute;right:27%;top:23%;height:65%;width:clamp(34px,5vw,76px);background:linear-gradient(90deg,rgba(219,193,142,.05),rgba(255,247,218,.88) 48%,#fff5d8 52%,rgba(190,157,95,.12));filter:blur(.4px);box-shadow:0 0 34px 12px rgba(210,184,128,.25),0 0 110px 48px rgba(202,172,111,.15)}
 .light:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(255,223,161,.3) 68%,transparent)}
-.floor{position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.3)),repeating-linear-gradient(170deg,transparent 0 45px,rgba(224,159,91,.08) 46px,transparent 48px)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,transparent,rgba(90,74,47,.12)),repeating-linear-gradient(170deg,transparent 0 45px,rgba(120,98,63,.12) 46px,transparent 48px)}
 .roots{position:absolute;right:13%;bottom:13%;width:62%;height:48%;opacity:.85}
-.roots path{fill:none;stroke:#b8793e;stroke-width:1.15;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(227,139,62,.45))}
+.roots path{fill:none;stroke:#766447;stroke-width:1.8;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(118,94,53,.25))}
 .sprout{position:absolute;right:21%;bottom:17%;width:44px;height:68px}
 .sprout:before{content:"";position:absolute;left:21px;bottom:0;width:1px;height:45px;background:#a9a16c;transform:rotate(8deg);transform-origin:bottom}
-.sprout i{position:absolute;display:block;width:19px;height:10px;border:1px solid #9a9c5e;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#78804d,#252c1d)}
+.sprout i{position:absolute;display:block;width:19px;height:10px;border:1px solid #75804e;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#a4a56b,#647046)}
 .sprout i:first-child{left:2px;top:17px;transform:rotate(20deg)}
 .sprout i:last-child{right:0;top:5px;transform:rotate(-25deg)}
 .hero-content{position:relative;z-index:2;padding-top:68px;max-width:670px}.hero-content:after{content:"";display:block;width:1px;height:64px;background:linear-gradient(var(--gold),transparent);margin:38px 0 0 3px;opacity:.65}
 .kicker,.eyebrow{font-size:9px;letter-spacing:.31em;text-transform:uppercase;color:var(--gold)}
 .kicker{display:flex;align-items:center;gap:15px}
 .kicker:before{content:"";width:34px;height:1px;background:var(--gold)}
-h1{font:300 clamp(112px,17vw,224px)/.72 var(--serif);letter-spacing:.015em;margin:40px 0 26px;color:#e9c88f;text-shadow:0 10px 60px rgba(220,157,81,.12)}
-.subtitle{font:400 clamp(23px,3vw,37px)/1.08 var(--serif);letter-spacing:.13em;text-transform:uppercase;color:#eadcc7;margin:0 0 24px}
-.byline{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#b9a991}
+h1{font:400 clamp(112px,17vw,224px)/.72 var(--serif);letter-spacing:.015em;margin:40px 0 26px;color:#3b3329;text-shadow:0 2px 0 rgba(255,255,255,.45)}
+.subtitle{font:400 clamp(23px,3vw,37px)/1.08 var(--serif);letter-spacing:.13em;text-transform:uppercase;color:#69502d;margin:0 0 24px}
+.byline{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#766a57}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 23px;border:1px solid rgba(218,184,126,.55);font-size:9px;letter-spacing:.18em;text-transform:uppercase;transition:background .2s,border-color .2s}
-.button.primary{background:#d4ad70;color:#1b100b;border-color:#d4ad70}
-.button:hover{background:#f0d7a4;color:#1b100b;border-color:#f0d7a4}
-.purchase{padding:90px 0;background:#e8dfd1;color:#21150f}
+.button.primary{background:#92703c;color:#fff9ed;border-color:#92703c}
+.button:hover{background:#6e5129;color:#fff9ed;border-color:#6e5129}
+.purchase{padding:90px 0;background:#d9cbb2;color:#211b14}
 .purchase-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
 .purchase h2{font:400 clamp(42px,6vw,72px)/.95 var(--serif);margin:14px 0 12px}
 .purchase p{margin:0;color:#65584a;font-size:13px;line-height:1.8}
 .purchase .button{flex:none}
 @media(max-width:760px){.hero-actions{gap:10px}.button{min-height:46px;padding:0 16px;font-size:8px}.purchase{padding:70px 0}.purchase-inner{align-items:flex-start;flex-direction:column;gap:25px}}
-.hero-foot{position:absolute;bottom:35px;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;color:#a9977e;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.hero-foot{position:absolute;bottom:35px;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;color:#756a58;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
 .rule{display:flex;align-items:center;gap:12px}.rule:before{content:"";width:38px;height:1px;background:var(--gold)}
 section{position:relative}
 .intro{padding:155px 0 160px;background:radial-gradient(ellipse at 92% 10%,rgba(255,255,255,.32),transparent 38%),#e8dfd1;color:#21150f}
@@ -63,17 +63,17 @@ section{position:relative}
 .intro-copy{padding-top:48px;max-width:620px;border-top:1px solid rgba(75,54,34,.22)}
 .intro-copy p{font-size:15px;line-height:2;color:#5d5145;margin:0 0 22px}
 .intro-copy .opening{font:400 29px/1.35 var(--serif);color:#2c1d14}
-.passage{padding:160px 0 170px;text-align:center;background:radial-gradient(ellipse at 50% 50%,#32180e 0,#180b07 48%,#100706 78%);border-top:1px solid rgba(201,165,108,.13);border-bottom:1px solid rgba(201,165,108,.13)}
+.passage{padding:160px 0 170px;text-align:center;background:radial-gradient(ellipse at 50% 50%,#55412c 0,#2b2118 48%,#1d1711 78%);border-top:1px solid rgba(201,165,108,.13);border-bottom:1px solid rgba(201,165,108,.13)}
 .passage-inner{max-width:880px;margin:auto}
 .passage .eyebrow{margin-bottom:40px}
 blockquote{margin:0;font:400 clamp(34px,5vw,64px)/1.17 var(--serif);color:#e8d4b4;text-wrap:balance}
 .passage small{display:block;margin-top:35px;color:#9e8057;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
-.author{padding:132px 0;border-top:1px solid var(--line);background:radial-gradient(ellipse at 12% 50%,rgba(116,58,29,.13),transparent 45%),#170d09}
+.author{padding:132px 0;border-top:1px solid var(--line);background:#e8dfd1;color:#2c241b}
 .author-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center}
-.author-name{font:400 clamp(48px,7vw,88px)/.85 var(--serif);color:#c6a16b;letter-spacing:.03em}
+.author-name{font:400 clamp(48px,7vw,88px)/.85 var(--serif);color:#92703c;letter-spacing:.03em}
 .author-copy h2{font:400 42px var(--serif);margin:18px 0}
-.author-copy p{max-width:490px;color:#b7a995;font-size:13px;line-height:1.9}
-footer{padding:25px 0;border-top:1px solid rgba(233,223,207,.1);color:#887b6a}
+.author-copy p{max-width:490px;color:#655b4d;font-size:13px;line-height:1.9}
+footer{padding:25px 0;border-top:1px solid rgba(73,54,31,.16);color:#756b5c;background:#e8dfd1}
 .foot{display:flex;justify-content:space-between;gap:20px;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
 @media(max-width:760px){
 .shell{width:calc(100% - 42px)}header{height:68px}nav{gap:17px}nav a{font-size:8px;letter-spacing:.1em}nav .nav-buy{padding:10px 11px}
@@ -91,12 +91,12 @@ footer{padding:25px 0;border-top:1px solid rgba(233,223,207,.1);color:#887b6a}
 <section class="hero">
 <div class="scene" aria-hidden="true"><div class="wall"></div><div class="light"></div><svg class="roots" viewBox="0 0 520 330" preserveAspectRatio="none"><path d="M500 325 C420 275 395 230 330 210 S230 185 185 130 S95 80 20 12"/><path d="M500 325 C430 290 400 270 355 260 S265 250 220 205 S120 165 65 118"/><path d="M500 325 C440 265 420 215 405 170 S355 105 330 20"/><path d="M440 285 C390 235 355 220 300 225 S215 250 160 295"/><path d="M365 260 C340 220 330 175 290 145 S225 110 210 45"/><path d="M330 210 C295 180 260 175 235 150 S185 100 170 65"/><path d="M405 170 C370 150 345 125 330 80"/><path d="M220 205 C185 190 150 185 125 155"/></svg><div class="sprout"><i></i><i></i></div><div class="floor"></div></div>
 <div class="shell"><div class="hero-content"><div class="kicker">Філософська притча</div><h1>САД</h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="byline">Віталій Мігович</p><div class="hero-actions"><a class="button primary" href="https://play.google.com/store/books/details/Vitalii_Migovich_%D0%A1%D0%90%D0%94?id=hTAvEgAAQBAJ" target="_blank" rel="noopener noreferrer">Купити книгу ↗</a><a class="button" href="#book">Про книгу</a></div></div></div>
-<div class="shell hero-foot"><span>Книга про межі людського світу</span><a class="rule" href="#book">Про книгу</a></div>
+<div class="shell hero-foot"><span>Філософська притча · Віталій Мігович</span><a class="rule" href="#book">Про книгу</a></div>
 </section>
 <section class="intro" id="book"><div class="shell intro-grid"><div><div class="eyebrow dark">Задум книги</div><h2>Межа —<br>не завжди<br>кінець світу.</h2></div><div class="intro-copy"><p class="opening">Людина пояснює світ, щоб у ньому жити. Але кожне пояснення водночас відкриває одне й приховує інше.</p><p>«САД» — філософська притча про те, як людина створює межі, називає речі, будує правила й поступово починає сприймати власні пояснення як саму реальність.</p><p>Це книга не про готові відповіді. Вона запрошує придивитися до того, як виникають наші переконання, що ми вважаємо очевидним і де проходить межа між знанням та сумнівом.</p></div></div></section>
-<section class="passage"><div class="shell passage-inner"><div class="eyebrow">Початок</div><blockquote>«Спочатку він створив світ.<br>Світ був великий, тому в ньому важко було щось назвати своїм.<br>Тоді він відділив від світу Сад».</blockquote><small>САД · Віталій Мігович</small></div></section>
+<section class="passage"><div class="shell passage-inner"><div class="eyebrow" style="color:#d7bd8c">Зі сторінок книги</div><blockquote>«Спочатку він створив світ.<br>Світ був великий, тому в ньому важко було щось назвати своїм.<br>Тоді він відділив від світу Сад».</blockquote><small>САД · Віталій Мігович</small></div></section>
 <section class="purchase" id="buy"><div class="shell purchase-inner"><div><div class="eyebrow dark">Придбати книгу</div><h2>САД. Між поясненням і сумнівом</h2><p>Електронне видання у Google Play Books.</p></div><a class="button primary" href="https://play.google.com/store/books/details/Vitalii_Migovich_%D0%A1%D0%90%D0%94?id=hTAvEgAAQBAJ" target="_blank" rel="noopener noreferrer">Перейти до покупки ↗</a></div></section>
-<section class="author" id="author"><div class="shell author-grid"><div class="author-name">Віталій<br>Мігович</div><div class="author-copy"><div class="eyebrow">Автор</div><h2>САД. Між поясненням і сумнівом</h2><p>Філософська притча про вибір, пізнання, межу та відповідальність. Історії й образи книги — простір для роздуму, а не інструкція з готовими висновками.</p></div></div></section>
+<section class="author" id="author"><div class="shell author-grid"><div class="author-name">Віталій<br>Мігович</div><div class="author-copy"><div class="eyebrow dark">Автор</div><h2>САД. Між поясненням і сумнівом</h2><p>Філософська притча про вибір, пізнання, межу та відповідальність. Історії й образи книги — простір для роздуму, а не інструкція з готовими висновками.</p></div></div></section>
 </main>
 <footer><div class="shell foot"><span>САД — Віталій Мігович</span><span>© 2026</span></div></footer>
 </body></html>
