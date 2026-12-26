@@ -43,6 +43,16 @@ nav a:hover{color:#f2d6a5}
 h1{font:300 clamp(112px,17vw,224px)/.72 var(--serif);letter-spacing:.015em;margin:40px 0 26px;color:#e9c88f}
 .subtitle{font:400 clamp(23px,3vw,37px)/1.08 var(--serif);letter-spacing:.13em;text-transform:uppercase;color:#eadcc7;margin:0 0 24px}
 .byline{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#b9a991}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 23px;border:1px solid rgba(218,184,126,.55);font-size:9px;letter-spacing:.18em;text-transform:uppercase;transition:background .2s,border-color .2s}
+.button.primary{background:#d4ad70;color:#1b100b;border-color:#d4ad70}
+.button:hover{background:#f0d7a4;color:#1b100b;border-color:#f0d7a4}
+.purchase{padding:90px 0;background:#e8dfd1;color:#21150f}
+.purchase-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.purchase h2{font:400 clamp(42px,6vw,72px)/.95 var(--serif);margin:14px 0 12px}
+.purchase p{margin:0;color:#65584a;font-size:13px;line-height:1.8}
+.purchase .button{flex:none}
+@media(max-width:760px){.hero-actions{gap:10px}.button{min-height:46px;padding:0 16px;font-size:8px}.purchase{padding:70px 0}.purchase-inner{align-items:flex-start;flex-direction:column;gap:25px}}
 .hero-foot{position:absolute;bottom:35px;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;color:#a9977e;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
 .rule{display:flex;align-items:center;gap:12px}.rule:before{content:"";width:38px;height:1px;background:var(--gold)}
 section{position:relative}
@@ -80,11 +90,12 @@ footer{padding:25px 0;border-top:1px solid rgba(233,223,207,.1);color:#887b6a}
 <main id="top">
 <section class="hero">
 <div class="scene" aria-hidden="true"><div class="wall"></div><div class="light"></div><svg class="roots" viewBox="0 0 520 330" preserveAspectRatio="none"><path d="M500 325 C420 275 395 230 330 210 S230 185 185 130 S95 80 20 12"/><path d="M500 325 C430 290 400 270 355 260 S265 250 220 205 S120 165 65 118"/><path d="M500 325 C440 265 420 215 405 170 S355 105 330 20"/><path d="M440 285 C390 235 355 220 300 225 S215 250 160 295"/><path d="M365 260 C340 220 330 175 290 145 S225 110 210 45"/><path d="M330 210 C295 180 260 175 235 150 S185 100 170 65"/><path d="M405 170 C370 150 345 125 330 80"/><path d="M220 205 C185 190 150 185 125 155"/></svg><div class="sprout"><i></i><i></i></div><div class="floor"></div></div>
-<div class="shell"><div class="hero-content"><div class="kicker">Філософська притча</div><h1>САД</h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="byline">Віталій Мігович</p></div></div>
+<div class="shell"><div class="hero-content"><div class="kicker">Філософська притча</div><h1>САД</h1><p class="subtitle">Між поясненням<br>і сумнівом</p><p class="byline">Віталій Мігович</p><div class="hero-actions"><a class="button primary" href="https://play.google.com/store/books/details/Vitalii_Migovich_%D0%A1%D0%90%D0%94?id=hTAvEgAAQBAJ" target="_blank" rel="noopener noreferrer">Купити книгу ↗</a><a class="button" href="#book">Про книгу</a></div></div></div>
 <div class="shell hero-foot"><span>Книга про межі людського світу</span><a class="rule" href="#book">Про книгу</a></div>
 </section>
 <section class="intro" id="book"><div class="shell intro-grid"><div><div class="eyebrow dark">Задум книги</div><h2>Межа —<br>не завжди<br>кінець світу.</h2></div><div class="intro-copy"><p class="opening">Людина пояснює світ, щоб у ньому жити. Але кожне пояснення водночас відкриває одне й приховує інше.</p><p>«САД» — філософська притча про те, як людина створює межі, називає речі, будує правила й поступово починає сприймати власні пояснення як саму реальність.</p><p>Це книга не про готові відповіді. Вона запрошує придивитися до того, як виникають наші переконання, що ми вважаємо очевидним і де проходить межа між знанням та сумнівом.</p></div></div></section>
 <section class="passage"><div class="shell passage-inner"><div class="eyebrow">Початок</div><blockquote>«Спочатку він створив світ.<br>Світ був великий, тому в ньому важко було щось назвати своїм.<br>Тоді він відділив від світу Сад».</blockquote><small>САД · Віталій Мігович</small></div></section>
+<section class="purchase" id="buy"><div class="shell purchase-inner"><div><div class="eyebrow dark">Придбати книгу</div><h2>САД. Між поясненням і сумнівом</h2><p>Електронне видання у Google Play Books.</p></div><a class="button primary" href="https://play.google.com/store/books/details/Vitalii_Migovich_%D0%A1%D0%90%D0%94?id=hTAvEgAAQBAJ" target="_blank" rel="noopener noreferrer">Перейти до покупки ↗</a></div></section>
 <section class="author" id="author"><div class="shell author-grid"><div class="author-name">Віталій<br>Мігович</div><div class="author-copy"><div class="eyebrow">Автор</div><h2>САД. Між поясненням і сумнівом</h2><p>Філософська притча про вибір, пізнання, межу та відповідальність. Історії й образи книги — простір для роздуму, а не інструкція з готовими висновками.</p></div></div></section>
 </main>
 <footer><div class="shell foot"><span>САД — Віталій Мігович</span><span>© 2026</span></div></footer>
